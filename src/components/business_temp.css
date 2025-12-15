@@ -1,0 +1,74 @@
+
+.business-wrapper {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+  
+  .template-section {
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  
+    /* Add spacing between sections */
+    margin-bottom: 40px;
+    border-radius: 20px;
+    overflow: hidden;
+  }
+  
+  .template-overlay {
+    position: absolute;
+    bottom: 30px;
+    left: 30px;
+    background: rgba(0, 0, 0, 0.5);
+    padding: 20px 30px;
+    border-radius: 10px;
+    color: #fff;
+    max-width: 80%;
+  }
+  
+  .template-overlay h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+  
+  .view-button {
+    display: inline-block;
+    background-color: #00aaff;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+  
+  .view-button:hover {
+    background-color: #0077cc;
+  }
+  
+  
+  .view-button,
+  .download-button {
+    margin-top: 10px;
+    color: white;
+    background-color: #007bff;
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    text-decoration: none;
+    font-size: 16px;
+    transition: background-color 0.3s;
+  }
+  
+  .view-button:hover,
+  .download-button:hover {
+    background-color: #0056b3;
+  }
+  
+  
